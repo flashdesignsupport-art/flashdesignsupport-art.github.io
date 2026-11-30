@@ -14,7 +14,7 @@
 </head>
 <body>
 <h1>Privacy Policy – Buzz Mosaic</h1>
-<p class="muted">Effective date: November 24, 2026 · Developer: Flash Designs</p>
+<p class="muted">Effective date: November 30, 2026 · Developer: Flash Designs</p>
 
 <p>Buzz Mosaic ("the game") is a casual puzzle game for players of all ages. We built it so that it works without
 collecting personal information. This page explains what the game stores, what it does not do, and how to contact us.</p>
@@ -22,15 +22,15 @@ collecting personal information. This page explains what the game stores, what i
 <h2>1. Information we collect</h2>
 <p><strong>We, the developer, do not collect personal information.</strong> The game has no accounts, no sign-in, no
 chat, no social features and no analytics of our own, and we run no server. We do not ask for your name, email address,
-phone number, contacts, photos or precise location. The only data that leaves your device is the data Google AdMob
-handles to show ads (section 4).</p>
+phone number, contacts, photos or precise location. Data leaves your device in two cases only: the data Google AdMob
+handles to show ads (section 4), and a date check with Google's servers that unlocks the daily gift (section 7).</p>
 
 <h2>2. Information stored only on your device</h2>
 <p>To remember your progress, the game saves a small amount of data <strong>on your device only</strong>:</p>
 <ul>
   <li>Your level, Honey Coins, power-ups (Magnet, Shuffle, Turbo, Queen Sweep) and which tutorials you have seen.</li>
-  <li>Your settings: sound, language and colorblind mode.</li>
-  <li>Whether you are under 13 or 13 and older. On first launch the game asks for your year of birth with a neutral
+  <li>Your settings: sound, language, colorblind mode and whether the daily reminder is on, and your daily gift progress.</li>
+  <li>Whether you are under 13 or 13 and older. On first launch the game asks for your month and year of birth with a neutral
       age screen; only the resulting age group is kept, and only on the device. It is used to keep the game suitable
       for younger players and to choose how ads are requested.</li>
 </ul>
@@ -41,13 +41,16 @@ settings, deletes it completely.</p>
 <ul>
   <li><strong>Internet and network state</strong>: to load ads.</li>
   <li><strong>Vibration</strong>: for gentle haptic feedback when you tap.</li>
+  <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: only if you say yes, for at most one daily reminder that your
+      free gift is ready. Reminders are scheduled on your phone; no data is sent. You can turn them off in the Pause menu
+      or in Android's settings.</li>
   <li><strong>Advertising ID and Android ad services</strong> (AD_ID, ACCESS_ADSERVICES_AD_ID, ACCESS_ADSERVICES_ATTRIBUTION,
       ACCESS_ADSERVICES_TOPICS): used by Google AdMob for players 13 and older only. For players under 13, or whose age
       is unknown, ad requests are marked as child-directed and the advertising ID is not used for ads.</li>
   <li><strong>Wake lock and foreground service</strong>: added automatically by Google's libraries for their background
       tasks. The game itself does not run in the background.</li>
 </ul>
-<p>The game does not use the camera, microphone, contacts, storage, location, notifications or any other permission.</p>
+<p>The game does not use the camera, microphone, contacts, storage, location or any other permission.</p>
 
 <h2>4. Advertising</h2>
 <p>The game shows ads through <strong>Google AdMob</strong>, an ad SDK that is self-certified under the Google Play
@@ -79,8 +82,13 @@ Act (COPPA) and the EU General Data Protection Regulation (GDPR). We do not know
 children, and ads shown to children only use the child-directed settings described in section 4.</p>
 
 <h2>7. Third-party services</h2>
-<p>The game uses Google AdMob (Google Mobile Ads SDK and the User Messaging Platform for consent). The game can be
-played without an internet connection; while offline, optional reward videos are not available. The game engine
+<p>The game uses Google AdMob (Google Mobile Ads SDK and the User Messaging Platform for consent). Date check: when the
+device is online, the game sends a simple request without content to Google's servers (www.google.com) to read the
+current date from the reply. We use that date only to decide when the next daily gift is available, so that changing the
+phone's clock does not unlock it. The request contains no account, advertising ID or other identifier added by the game
+and no game data, and the game keeps no cookies from it. Like any internet connection, it reveals the device's IP address
+(which can indicate approximate location) and basic technical details of the request to Google. The game can be
+played without an internet connection; while offline, the daily gift and optional reward videos are not available. The game engine
 (Unity) is built without analytics or crash reporting, so it sends nothing. The game is distributed through Google
 Play. Google may process information as described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
